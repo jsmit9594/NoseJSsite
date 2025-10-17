@@ -1,0 +1,24 @@
+<%- include('../partials/head') %>
+
+
+  <div class="navbar">
+    <div class="navbar-brand">Soda POP</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <div class="nav-links" id="navLinks">
+      <a href="/">Home</a>
+      <a href="/services">Services</a>
+    </div>
+  </div>
+
+
+<div class="card">
+  <h1>Contact</h1>
+  <p>We’d love to hear from you.</p>
+  <form class="card" method="post" action="#">
+    <label>Name<br><input type="text" placeholder="Your name" required></label><br><br>
+    <label>Email<br><input type="email" placeholder="you@example.com" required></label><br><br>
+    <label>Message<br><textarea rows="4" placeholder="How can we help?"></textarea></label><br><br>
+    <button class="btn" type="submit" disabled>Submit (demo)</button>
+  </form>
+</div>
+<%- include('../partials/foot') %>

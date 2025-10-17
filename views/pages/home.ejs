@@ -1,0 +1,26 @@
+<%- include('../partials/head') %>
+
+
+  <div class="navbar">
+    <div class="navbar-brand">Soda POP</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <div class="nav-links" id="navLinks">
+      <a href="/contact">Contact</a>
+      <a href="/services">Services</a>
+    </div>
+  </div>
+
+
+<section class="hero">
+  <h1>Welcome to <%= site.brandName %></h1>
+  <a class="btn" href="/services">Explore Services</a>
+</section>
+<div class="card">
+  <h2>Why choose us?</h2>
+  <ul>
+    <li>Locally owned and operated</li>
+    <li>Drink is the best in the nation</li>
+    <li>Will never disapoint</li>
+  </ul>
+</div>
+<%- include('../partials/foot') %>
