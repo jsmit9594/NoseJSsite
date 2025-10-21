@@ -18,10 +18,15 @@ body {
     background: repeating-linear-gradient(135deg,
     rgb(255, 87, 87) 0px 25vh,
     yellow 25vh 50vh,
-    #61a9be 50vh 75vh,
-    rgb(168, 104, 168) 75vh 100vh
+    rgb(68, 207, 68) 50vh 75vh,
+    #61a9be 75vh 100vh,
+    rgb(168, 104, 168) 100vh 125vh
   );
   height: 100vh;
+
+  animation: slideColumns 2s ease-out forwards;
+   will-change: transform;
+
 }
 
 .container {
@@ -62,6 +67,7 @@ nav a:hover {
     border-radius: 12px;
     box-shadow: 0 6px 16px rgba(0, 0, 0, .06);
     margin: 1rem 0;
+    animation: slideDownFast 4.5s ease-in-out forwards;
 }
 
 .btn {
@@ -83,6 +89,7 @@ nav a:hover {
     padding: 1rem 0;
     color: #000000;
     text-align: center;
+    animation: slideDownFast 3.5s ease-in-out forwards;
 }
 
 form {
@@ -111,6 +118,7 @@ form {
       background-color: #ff3366;
       padding: 0.75rem 1.5rem;
       color: white;
+      animation: slideDownFast 5.5s ease-in-out forwards;
     }
 
     .navbar-brand {
@@ -138,3 +146,24 @@ form {
       font-size: 1.5rem;
       cursor: pointer;
     }
+
+    @keyframes slideDownFast {
+      0% {
+        transform: translateY(-2000%);
+        opacity: 0;
+      }
+      100% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideColumns {
+  from {
+    background-position: -100vw 0;
+  }
+  to {
+    background-position: 100vw 0;
+  }
+}
+
